@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html lang="de"><head><meta charset="utf-8"><title>Umzug</title></head><body>
+<script>
+/* Brücke: gibt den alten Fortschritt (nur) an musik.grammarbox.de weiter */
+(function(){var db=null;try{db=localStorage.getItem('singtrainer2')}catch(e){}
+  try{parent.postMessage({type:'singtrainer-umzug',db:db},'https://musik.grammarbox.de')}catch(e){}})();
+</script>
+</body></html>

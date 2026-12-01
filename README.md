@@ -1,7 +1,10 @@
-# Bläsertrainer
+# Weiterleitung singtrainer.grammarbox.de → musik.grammarbox.de
 
-Adresse: https://blaesertrainer.grammarbox.de/
+Der Singtrainer heißt jetzt **Musiktrainer** und läuft unter https://musik.grammarbox.de/ (Code im Repo `ehma80/singtrainer`).
 
-Der Bläsertrainer ist ein Bereich des **Musiktrainers** (Code im Repo `ehma80/singtrainer`). Diese Seite öffnet ihn direkt im Bereich „Bläser“: Instrumentwahl (Trompete, Klarinette, Tenorhorn in B, Altsaxophon in Es, Querflöte in C), je 40 Übungen im Ansatz-, Melodie- und Harmonietrainer, alle Noten in der Stimmung des Instruments.
+Dieses Repo bedient nur noch die alte Adresse **singtrainer.grammarbox.de**:
 
-Profile und Fortschritt werden mit dem Musiktrainer geteilt und bleiben auf dem jeweiligen Gerät.
+- `index.html` leitet zur neuen Adresse weiter und nimmt den auf dem Gerät gespeicherten Fortschritt mit.
+- `bruecke.html` gibt den alten Fortschritt an musik.grammarbox.de weiter, wenn jemand die neue Adresse direkt öffnet.
+
+Der Bläsertrainer ist erreichbar unter https://musik.grammarbox.de/?bereich=blaeser
